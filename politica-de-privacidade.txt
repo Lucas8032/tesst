@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade - Nayara Tiepo Niza</title>
+
+<style>
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f4f6f9; color: #333; }
+
+/* HEADER */
+header {
+background: linear-gradient(135deg, #0a2a4f, #154a8a);
+padding: 25px 40px;
+color: #fff;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+header h1 {
+margin: 0;
+font-size: 26px;
+font-weight: 600;
+letter-spacing: 1px;
+}
+
+nav a {
+color: #fff;
+margin-left: 25px;
+text-decoration: none;
+font-size: 16px;
+font-weight: 500;
+}
+
+/* SECTION */
+section {
+max-width: 1100px;
+margin: 60px auto;
+padding: 40px;
+background: #fff;
+border-radius: 12px;
+box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+h2 {
+color: #0a2a4f;
+font-size: 28px;
+margin-bottom: 15px;
+}
+
+p, li {
+font-size: 17px;
+line-height: 1.7;
+}
+
+ul {
+padding-left: 22px;
+}
+
+/* FOOTER */
+footer {
+background: #0a2a4f;
+padding: 25px;
+color: #fff;
+text-align: center;
+margin-top: 60px;
+}
+
+footer a {
+color: #79b8ff;
+text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Nayara Tiepo Niza</h1>
+
+<nav>
+<a href="index.html">Início</a>
+<a href="politica-de-privacidade.html">Política de Privacidade</a>
+</nav>
+
+</header>
+
+<section>
+
+<h2>Política de Privacidade</h2>
+
+<p>
+Esta Política de Privacidade descreve como as informações dos usuários são coletadas, utilizadas e protegidas durante a utilização do site da empresa
+<strong>65.817.102 Nayara Tiepo Niza</strong>.
+</p>
+
+<p>
+A empresa está inscrita no CNPJ
+<strong>65.817.102/0001-40</strong>,
+foi fundada em
+<strong>20/03/2026</strong>,
+na cidade de
+<strong>São Carlos – SP</strong>,
+atuando na atividade
+<strong>82.19-9-99 - Preparação de documentos e serviços especializados de apoio administrativo não especificados anteriormente</strong>,
+mantendo sua situação cadastral
+<strong>Ativa</strong>.
+</p>
+
+<h2>Coleta de Informações</h2>
+
+<p>
+Poderemos coletar informações fornecidas voluntariamente pelos usuários por meio dos formulários de contato disponíveis no site, incluindo nome, telefone, endereço de e-mail e demais informações necessárias para o atendimento.
+</p>
+
+<h2>Uso das Informações</h2>
+
+<ul>
+<li>Responder dúvidas e solicitações enviadas pelos usuários;</li>
+<li>Prestar atendimento administrativo e suporte;</li>
+<li>Melhorar continuamente nossos serviços e a experiência do usuário;</li>
+<li>Cumprir obrigações legais e regulatórias quando aplicáveis.</li>
+</ul>
+
+<h2>Proteção de Dados</h2>
+
+<p>
+Adotamos medidas técnicas e administrativas para proteger as informações pessoais contra acessos não autorizados, perda, alteração ou divulgação indevida, buscando manter a segurança e a confidencialidade dos dados.
+</p>
+
+<h2>Cookies</h2>
+
+<p>
+Este site poderá utilizar cookies para melhorar a navegação, personalizar conteúdos e analisar o desempenho da plataforma. O usuário poderá desabilitar os cookies diretamente nas configurações de seu navegador, caso deseje.
+</p>
+
+<h2>Compartilhamento de Informações</h2>
+
+<p>
+Os dados pessoais não são vendidos nem compartilhados com terceiros, exceto quando necessário para cumprimento de obrigações legais ou mediante autorização do próprio usuário.
+</p>
+
+<h2>Direitos do Usuário</h2>
+
+<p>
+O usuário poderá solicitar informações sobre seus dados pessoais, bem como atualização, correção ou exclusão, quando aplicável, observadas as disposições da legislação vigente.
+</p>
+
+<h2>Alterações nesta Política</h2>
+
+<p>
+Esta Política de Privacidade poderá ser atualizada periodicamente para refletir melhorias em nossos serviços ou alterações legais. Recomendamos sua consulta regularmente.
+</p>
+
+<h2>Contato</h2>
+
+<p>
+Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento de dados pessoais, entre em contato com
+<strong>Nayara Tiepo Niza</strong>.
+</p>
+
+</section>
+
+<footer>
+© 2025 Nayara Tiepo Niza • CNPJ 65.817.102/0001-40
+<br>
+<a href="index.html">Voltar para o Início</a>
+</footer>
+
+</body>
+</html>
